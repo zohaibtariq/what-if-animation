@@ -11,6 +11,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 from wi import STUDIO, ep_dir, out_dir
 
+import utils.transport
+import utils.session
 slug = sys.argv[1]
 cols = int(sys.argv[sys.argv.index('--cols') + 1]) if '--cols' in sys.argv else 3
 tl = json.loads((ep_dir(slug) / 'timeline.json').read_text(encoding='utf-8'))
